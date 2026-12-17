@@ -20,4 +20,6 @@ dependencies:
   - node
   - python
   - tesseract
-  - {name: yt-dlp, optional: true}
+  - name: yt-dlp
+    optional: true
+    reason: fetches match video when fgc-matchwatch's venv is not installed alongside
