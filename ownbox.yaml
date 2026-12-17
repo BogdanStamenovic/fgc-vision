@@ -14,3 +14,10 @@ install:
   remove: []
 command:
   linux: .venv/bin/fgc-vision
+
+dependencies:
+  - ffmpeg
+  - node
+  - python
+  - tesseract
+  - {name: yt-dlp, optional: true}
